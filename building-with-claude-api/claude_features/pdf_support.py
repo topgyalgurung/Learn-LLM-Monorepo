@@ -65,7 +65,8 @@ add_user_message(messages,[
     },
     {
         "type":"text",
-        "text": "Summarize the document in one sentence"
+        "text": "Summarize the document in one sentence",
+        "citations":{"enabled": True}
     }
 ])
 print(chat(messages))

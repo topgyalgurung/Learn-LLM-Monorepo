@@ -1,4 +1,6 @@
+import base64
 
+from tool_use.helper import chat, add_user_message
 # Fire risk assessment prompt
 prompt = """
 Analyze the attached satellite image of a property with these specific steps:
@@ -31,3 +33,24 @@ Analyze the attached satellite image of a property with these specific steps:
 
 For each item above (1-5), write one sentence summarizing your findings, with your final response being the numeric Fire Risk Rating (1-4) with a brief justification.
 """
+
+# TODO: Read image data, feed into Claude
+with open("images/prop7.png", "rb") as f:
+    image_bytes = base64.standard_b64encode(f.read()).decode('utf-8')
+
+messages = []
+
+add_user_message(messages,[
+    {
+        "type": "message",
+        "source":{
+            "type": "base64",
+            "media_type": "image/png",
+            "data":image_bytes
+        }
+    },{
+        "type":"text",
+        "text": prompt
+    }
+])
+chat(messages)
