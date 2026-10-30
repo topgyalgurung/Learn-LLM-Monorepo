@@ -16,10 +16,18 @@ def chat(
         "messages": messages,
         "temperature": temperature,
         "stop_sequences": stop_sequences,
-            }
-
     }
 
+    if tools:
+        params["tools"]= tools
+    if thinking:
+        params["max_tokens"] = thinking_budget + 1000
+        params["thinking"] = {
+            "type": "enabled",
+            "budget_tokens": thinking_budget
+        }
+
+    
 messages = []
 
 add_user_message(messages, thinking_test_str)

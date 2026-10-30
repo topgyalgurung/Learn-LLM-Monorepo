@@ -1,59 +1,10 @@
 # Tools and Schemas
 
-from datetime import datetime, timedelta
+from anthropic.types import ToolParam
+from anthropic import Anthropic
 
-
-def add_duration_to_datetime(
-    datetime_str, duration=0, unit="days", input_format="%Y-%m-%d"
-):
-    date = datetime.strptime(datetime_str, input_format)
-
-    if unit == "seconds":
-        new_date = date + timedelta(seconds=duration)
-    elif unit == "minutes":
-        new_date = date + timedelta(minutes=duration)
-    elif unit == "hours":
-        new_date = date + timedelta(hours=duration)
-    elif unit == "days":
-        new_date = date + timedelta(days=duration)
-    elif unit == "weeks":
-        new_date = date + timedelta(weeks=duration)
-    elif unit == "months":
-        month = date.month + duration
-        year = date.year + month // 12
-        month = month % 12
-        if month == 0:
-            month = 12
-            year -= 1
-        day = min(
-            date.day,
-            [
-                31,
-                29 if year % 4 == 0 and (year % 100 != 0 or year % 400 == 0) else 28,
-                31,
-                30,
-                31,
-                30,
-                31,
-                31,
-                30,
-                31,
-                30,
-                31,
-            ][month - 1],
-        )
-        new_date = date.replace(year=year, month=month, day=day)
-    elif unit == "years":
-        new_date = date.replace(year=date.year + duration)
-    else:
-        raise ValueError(f"Unsupported time unit: {unit}")
-
-    return new_date.strftime("%A, %B %d, %Y %I:%M:%S %p")
-
-
-def set_reminder(content, timestamp):
-    print(f"----\nSetting the following reminder for {timestamp}:\n{content}\n----")
-
+client = Anthropic()
+model = "claude-haiku-4-5"
 
 add_duration_to_datetime_schema = {
     "name": "add_duration_to_datetime",
@@ -130,4 +81,43 @@ batch_tool_schema = {
     },
 }
 
-pass
+# Just hour and minute: "14:30"
+get_current_datetime_schema = ToolParam({
+  "name": "get_current_datetime",
+  "description": "Get the current local date and time, formatted as a string. Use this whenever the current date or time is needed — for example to timestamp an action, compute how long ago something happened, or answer questions about today's date. Returns the formatted string only; it cannot look up past or future dates, and it cannot report time in another timezone.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "date_format": {
+        "type": "string",
+        "description": "Python strftime format string controlling the output, e.g. '%Y-%m-%d %H:%M:%S' for '2026-09-16 14:30:00', '%Y-%m-%d' for the date alone, or '%H:%M' for the time alone. Must be a non-empty string. Defaults to '%Y-%m-%d %H:%M:%S' if omitted.",
+        "default": "%Y-%m-%d %H:%M:%S",
+        "minLength": 1
+      }
+    },
+    "required": [],
+    "additionalProperties": False
+  },
+  "strict": True
+})
+
+# messages = []
+
+# messages.append(
+#     {"role": "user",
+#      "content": "what is the exact time, formatted as HH:MM:SS?"
+#      }
+# )
+# response = client.messages.create(
+#     model=model,
+#     max_tokens=1000,
+#     messages=messages,
+#     tools=[get_current_datetime_schema]
+# )
+
+# messages.append({
+#     "role": "assistant",
+#     "content": response.content
+# })
+
+# messages

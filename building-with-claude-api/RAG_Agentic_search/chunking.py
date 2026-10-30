@@ -38,6 +38,7 @@ def chunk_by_sentence(text, max_sentences_per_chunk=5, overlap_sentences=1):
     
     return chunks
 
+
 # step 1: chunk text
 with open("./report.md", "r") as f:
     text = f.read()

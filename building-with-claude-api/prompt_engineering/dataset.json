@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "82",
+      "goal": "Strength training - muscle gain",
+      "restrictions": "Vegetarian, nut allergy, lactose intolerant"
+    },
+    "solution_criteria": [
+      "Meal plan is compact and covers exactly one full day",
+      "All meals avoid meat, nuts, dairy, and lactose",
+      "Daily protein intake supports muscle gain (minimum 1.6g per kg body weight)",
+      "Plan is practical and concise without unnecessary elaboration"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength-training athlete with multiple dietary restrictions (vegetarian, nut allergy, lactose intolerant) to verify the prompt can navigate complex nutritional constraints while maintaining protein intake"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "68",
+      "goal": "Marathon training with optimal energy and recovery",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day (breakfast, lunch, dinner, snacks)",
+      "Carbohydrates comprise 60-65% of total daily calories to support endurance performance",
+      "Total daily calories approximate 2,800-3,200 kcal for a 68kg endurance athlete",
+      "Includes practical, readily available foods that support marathon training and recovery"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a high-performance endurance athlete (marathon runner) with no dietary restrictions, requiring a calorie-dense, carbohydrate-focused meal plan for optimal energy and recovery"
+  },
+  {
+    "prompt_inputs": {
+      "height": "160 cm",
+      "weight": "55 kg",
+      "goal": "weight loss while maintaining athletic performance",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan contains 4-5 meals/snacks appropriate for a 55kg athlete with moderate caloric deficit (300-500 kcal below maintenance)",
+      "All meals are vegetarian and include adequate protein (1.6-2.0g per kg body weight daily) to preserve muscle mass during weight loss",
+      "Portion sizes are realistically scaled to athlete's body weight without excessive volumes",
+      "Plan maintains nutrient timing around training with carbohydrates and protein for performance support"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with an athlete of smaller stature/weight with a weight-loss goal to ensure the prompt generates appropriate portion sizes and caloric deficits without compromising performance nutrition"
+  }
+]

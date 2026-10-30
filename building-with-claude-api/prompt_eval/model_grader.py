@@ -1,7 +1,5 @@
 
-from prompt_eval.generate_test_dataset import add_assistant_message
-from prompt_eval.generate_test_dataset import add_user_message
-from prompt_eval.generate_test_dataset import chat
+from prompt_eval.generate_test_dataset import add_assistant_message, add_user_message, chat
 
 from code_grader import grade_syntax
 

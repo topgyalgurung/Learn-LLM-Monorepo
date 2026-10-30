@@ -1,9 +1,9 @@
 import argparse
 
-from langchain_community.vectorstores import Chroma
-from langchain_openai import OpenAIEmbeddings
-from langchain_openai import ChatOpenAI
-from langchain.promps import ChatPromptTemplate
+# from langchain_community.vectorstores import Chroma
+from langchain_chroma import Chroma
+from langchain_openai import OpenAIEmbeddings, ChatOpenAI
+from langchain_core.prompts import ChatPromptTemplate
 
 CHROMA_PATH = "chroma"
 

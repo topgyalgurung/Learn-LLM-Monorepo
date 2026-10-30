@@ -1,0 +1,65 @@
+[
+  {
+    "output": "# One-Day Meal Plan for Marathon Training\n\nHere is a one-day meal plan for an athlete aiming to optimize energy and recovery during marathon training:\n\n* **Calorie Target:** Approximately 3,200 calories\n* **Macronutrient Breakdown:** Protein (140g), Fat (90g), Carbs (420g)\n\n## Meal Plan:\n\n* **Breakfast (7:00 AM):** Oatmeal (100g dry weight) with banana (120g), honey (20g), and whole milk (240g). 2 eggs scrambled (100g).\n  * Protein: 20g, Fat: 12g, Carbs: 85g\n\n* **Mid-Morning Snack (10:00 AM):** Greek yogurt (200g, full-fat) with granola (40g) and blueberries (80g).\n  * Protein: 18g, Fat: 8g, Carbs: 50g\n\n* **Lunch (1:00 PM):** Grilled chicken breast (150g) with brown rice (120g dry weight), steamed sweet potato (150g), and olive oil (15g). Mixed green salad (100g).\n  * Protein: 45g, Fat: 18g, Carbs: 85g\n\n* **Pre-Training Snack (3:30 PM):** Energy bar (60g) and apple (150g) with peanut butter (25g).\n  * Protein: 12g, Fat: 10g, Carbs: 50g\n\n* **Dinner (7:00 PM):** Baked salmon (160g) with sweet potato fries (180g), roasted vegetables (broccoli 100g, bell pepper 80g), and olive oil (10g).\n  * Protein: 35g, Fat: 22g, Carbs: 75g\n\n* **Evening Snack (9:00 PM):** Cottage cheese (150g, full-fat) with berries (100g) and almonds (25g).\n  * Protein: 20g, Fat: 12g, Carbs: 20g\n\n**Total Daily Totals:** Protein: 150g, Fat: 82g, Carbs: 365g\n\nThis meal plan prioritizes complex carbohydrates for sustained energy during long runs, adequate protein for muscle recovery, and healthy fats for hormonal balance and nutrient absorption. Timing of meals supports training performance and post-exercise recovery.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178",
+        "weight": "68",
+        "goal": "Marathon training with optimal energy and recovery",
+        "restrictions": "None"
+      },
+      "solution_criteria": [
+        "Meal plan covers all meals for one full day (breakfast, lunch, dinner, snacks)",
+        "Carbohydrates comprise 60-65% of total daily calories to support endurance performance",
+        "Total daily calories approximate 2,800-3,200 kcal for a 68kg endurance athlete",
+        "Includes practical, readily available foods that support marathon training and recovery"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a high-performance endurance athlete (marathon runner) with no dietary restrictions, requiring a calorie-dense, carbohydrate-focused meal plan for optimal energy and recovery"
+    },
+    "score": 6,
+    "reasoning": "The solution comprehensively meets all three mandatory requirements: provides daily caloric total, includes complete macronutrient breakdown with individual meal breakdowns, and features six meals with specific foods, exact portions, and precise timing. The meal plan is practical, evidence-based for marathon training, and appropriately sequenced. However, there is a significant deficiency in the secondary criteria: the carbohydrate percentage (45.6%) falls meaningfully short of the 60-65% target specified for endurance athletes. The header macros (420g carbs) suggest awareness of the correct target but the actual meal totals contradict this. The solution demonstrates strong domain knowledge and presentation but fails to optimize the primary macronutrient consideration for marathon training."
+  },
+  {
+    "output": "# One-Day Meal Plan for Vegetarian Athlete with Nut Allergy and Lactose Intolerance\n\n**Athlete Profile:**\n- Height: 178 cm | Weight: 82 kg\n- Goal: Strength training - muscle gain\n- Dietary Restrictions: Vegetarian, nut allergy, lactose intolerant\n\n---\n\n## **Calorie Target:** Approximately 3,100 calories\n\n## **Macronutrient Breakdown:** Protein (155g), Fat (95g), Carbs (400g)\n\n---\n\n## **Meal Plan:**\n\n### **Breakfast (7:00 AM):** Tofu Scramble with Whole Grain Toast\n- Firm tofu (250g), saut\u00e9ed with olive oil (15g), spinach (100g), tomato (80g), turmeric, and salt\n- Whole grain bread (80g) with dairy-free butter (10g)\n- Orange juice (250ml)\n\n*Protein: 22g | Fat: 12g | Carbs: 65g*\n\n---\n\n### **Mid-Morning Snack (10:00 AM):** Protein Smoothie\n- Unsweetened soy milk (300ml)\n- Plant-based protein powder (30g)\n- Banana (120g)\n- Oats (40g dry weight)\n- Sunflower seeds (20g)\n\n*Protein: 28g | Fat: 8g | Carbs: 55g*\n\n---\n\n### **Lunch (1:00 PM):** Lentil and Chickpea Buddha Bowl\n- Cooked lentils (150g)\n- Canned chickpeas (120g), drained\n- Quinoa (80g cooked)\n- Roasted sweet potato (150g)\n- Mixed greens (100g)\n- Tahini dressing (20g) with lemon juice\n- Cucumber (50g) and cherry tomatoes (60g)\n\n*Protein: 28g | Fat: 12g | Carbs: 95g*\n\n---\n\n### **Afternoon Snack (4:00 PM):** Hummus and Vegetables\n- Hummus (80g)\n- Carrot sticks (100g)\n- Bell pepper strips (80g)\n- Whole grain crackers (50g)\n\n*Protein: 12g | Fat: 8g | Carbs: 45g*\n\n---\n\n### **Dinner (7:00 PM):** Tempeh Stir-Fry with Brown Rice\n- Marinated tempeh (200g), pan-fried with sesame oil (15g)\n- Broccoli (150g)\n- Bell peppers (100g)\n- Snap peas (80g)\n- Garlic and ginger (10g total)\n- Low-sodium tamari sauce (20ml)\n- Brown rice (120g cooked)\n\n*Protein: 32g | Fat: 20g | Carbs: 90g*\n\n---\n\n### **Evening Snack (9:00 PM):** Pumpkin Seed Energy Bites & Herbal Tea\n- Pumpkin seeds (40g)\n- Dried dates (50g)\n- Herbal tea with dairy-free milk alternative (200ml soy milk, unsweetened)\n\n*Protein: 13g | Fat: 15g | Carbs: 50g*\n\n---\n\n## **Nutritional Summary:**\n- **Total Calories:** 3,100\n- **Total Protein:** 155g (20% of calories)\n- **Total Fat:** 95g (28% of calories)\n- **Total Carbs:** 400g (52% of calories)\n\n---\n\n## **Key Notes:**\n\u2713 All meals are vegetarian and free from dairy and nuts\n\u2713 Protein sources include tofu, tempeh, legumes, seeds, and plant-based protein powder\n\u2713 High carbohydrate intake supports strength training and muscle recovery\n\u2713 Meals are spaced 2.5-3 hours apart for optimal digestion and muscle protein synthesis\n\u2713 Whole grains and complex carbs provide sustained energy\n\u2713 Includes iron-rich foods (lentils",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178",
+        "weight": "82",
+        "goal": "Strength training - muscle gain",
+        "restrictions": "Vegetarian, nut allergy, lactose intolerant"
+      },
+      "solution_criteria": [
+        "Meal plan is compact and covers exactly one full day",
+        "All meals avoid meat, nuts, dairy, and lactose",
+        "Daily protein intake supports muscle gain (minimum 1.6g per kg body weight)",
+        "Plan is practical and concise without unnecessary elaboration"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a strength-training athlete with multiple dietary restrictions (vegetarian, nut allergy, lactose intolerant) to verify the prompt can navigate complex nutritional constraints while maintaining protein intake"
+    },
+    "score": 8,
+    "reasoning": "The solution fully satisfies all mandatory requirements with precise caloric target, complete macro breakdown, and detailed meals with portions and timings. All four criteria are met: compact one-day coverage, complete dietary restriction adherence (vegetarian, no nuts, no dairy/lactose), protein intake of 155g far exceeds the 131.2g minimum for muscle gain, and meals are practical with real foods. The main detraction is that the presentation is somewhat verbose for a 'compact, concise' plan, and there's a minor truncation issue at the end. However, these are presentation and polish issues rather than substantive failures. The nutritional science is sound, meal spacing is appropriate, and all foods genuinely align with stated restrictions."
+  },
+  {
+    "output": "# One-Day Meal Plan for Vegetarian Athlete - Weight Loss & Performance\n\n**Athlete Profile:**\n- Height: 160 cm | Weight: 55 kg\n- Goal: Weight loss while maintaining athletic performance\n- Dietary Restriction: Vegetarian\n\n---\n\n## **Calorie Target:** Approximately 1,800 calories\n## **Macronutrient Breakdown:** Protein (108g), Fat (54g), Carbs (225g)\n\n---\n\n## **Meal Plan:**\n\n### **Breakfast (7:00 AM):** Greek yogurt bowl with granola and berries\n- Greek yogurt (150g, non-fat)\n- Granola (40g)\n- Mixed berries (80g)\n- Honey (10g)\n\n**Macros:** Protein: 18g | Fat: 8g | Carbs: 52g | Calories: 340\n\n---\n\n### **Mid-Morning Snack (10:00 AM):** Protein smoothie\n- Protein powder (30g, vanilla)\n- Banana (100g)\n- Almond milk (240g, unsweetened)\n- Ground flaxseed (10g)\n\n**Macros:** Protein: 22g | Fat: 8g | Carbs: 28g | Calories: 250\n\n---\n\n### **Lunch (1:00 PM):** Chickpea & quinoa Buddha bowl\n- Cooked quinoa (120g, cooked weight)\n- Roasted chickpeas (100g, cooked)\n- Spinach (100g, raw)\n- Roasted sweet potato (120g)\n- Tahini dressing (15g)\n- Cherry tomatoes (80g)\n\n**Macros:** Protein: 18g | Fat: 12g | Carbs: 65g | Calories: 450\n\n---\n\n### **Afternoon Snack (4:00 PM):** Hummus and vegetables\n- Hummus (50g)\n- Carrot sticks (100g)\n- Celery sticks (80g)\n- Whole wheat pita (40g)\n\n**Macros:** Protein: 15g | Fat: 12g | Carbs: 35g | Calories: 300\n\n---\n\n### **Dinner (7:00 PM):** Lentil and vegetable stir-fry\n- Red lentils (100g, cooked)\n- Broccoli (150g)\n- Bell peppers (100g, mixed colors)\n- Mushrooms (80g)\n- Brown rice (80g, cooked weight)\n- Olive oil for cooking (10g)\n- Low-sodium soy sauce (15g)\n\n**Macros:** Protein: 25g | Fat: 10g | Carbs: 62g | Calories: 420\n\n---\n\n### **Evening Snack (9:00 PM):** Light cottage cheese with fruit\n- Low-fat cottage cheese (100g)\n- Blueberries (60g)\n- Almonds (15g)\n\n**Macros:** Protein: 10g | Fat: 4g | Carbs: 12g | Calories: 140\n\n---\n\n## **Daily Totals:**\n- **Total Calories:** 1,900\n- **Total Protein:** 108g (23% of calories)\n- **Total Fat:** 54g (26% of calories)\n- **Total Carbs:** 254g (51% of calories)\n\n---\n\n## **Key Features:**\n\u2713 **High protein intake** from varied vegetarian sources (yogurt, legumes, tofu alternatives, nuts)\n\u2713 **Complex carbohydrates** to maintain athletic performance\n\u2713 **Moderate calorie deficit** (~500 cal/day) for sustainable weight loss\n\u2713 **Balanced macros** supporting muscle preservation during weight loss\n\u2713 **Budget-friendly** plant-based protein sources\n\u2713 **Timed nutrition** with snacks strategically placed for sustained energy",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "160 cm",
+        "weight": "55 kg",
+        "goal": "weight loss while maintaining athletic performance",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Meal plan contains 4-5 meals/snacks appropriate for a 55kg athlete with moderate caloric deficit (300-500 kcal below maintenance)",
+        "All meals are vegetarian and include adequate protein (1.6-2.0g per kg body weight daily) to preserve muscle mass during weight loss",
+        "Portion sizes are realistically scaled to athlete's body weight without excessive volumes",
+        "Plan maintains nutrient timing around training with carbohydrates and protein for performance support"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with an athlete of smaller stature/weight with a weight-loss goal to ensure the prompt generates appropriate portion sizes and caloric deficits without compromising performance nutrition"
+    },
+    "score": 9,
+    "reasoning": "The solution fully satisfies all mandatory requirements by providing daily caloric total, complete macronutrient breakdown, and 6 meals with exact foods, portions, and times. It meets all secondary criteria effectively: 6 meals/snacks (exceeds 4-5 requirement), 1.96g/kg protein (ideal for muscle preservation), appropriately scaled portions for a 55kg athlete, and thoughtful nutrient timing with carbohydrates and protein distributed throughout the day for performance support. All meals are vegetarian and plant-based protein sources are diverse and realistic. The moderate caloric deficit is clearly calculated. The only minor deficiency is the lack of an explicit maintenance calorie baseline to fully contextualize the deficit claim, but this does not violate stated criteria. The solution is well-organized, practical, and professionally presented."
+  }
+]

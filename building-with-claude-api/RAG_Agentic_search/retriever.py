@@ -38,6 +38,8 @@ class Retriever:
         if k_rrf < 0:
             raise ValueError("k_rrf must be non-negative.")
 
+        # get result from all indexes
+
         all_results = [
             index.search(query_text, k=k * 5) for index in self._indexes
         ]
@@ -45,6 +47,8 @@ class Retriever:
         doc_ranks = {}
         for idx, results in enumerate(all_results):
             for rank, (doc, _) in enumerate(results):
+                # track document ranks across indexes
+                # apply RRF scoring formula
                 doc_id = id(doc)
                 if doc_id not in doc_ranks:
                     doc_ranks[doc_id] = {
@@ -66,4 +70,5 @@ class Retriever:
         ]
         filtered_docs.sort(key=lambda x: x[1], reverse=True)
 
-        return filtered_docs[:k]
+        # return merged and sorted results 
+        return filtered_docs[:k] 

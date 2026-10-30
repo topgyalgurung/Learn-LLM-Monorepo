@@ -1,0 +1,17 @@
+# Virtual Environment created by uv
+.venv/
+
+# uv build and distribution artifacts
+dist/
+build/
+wheels/
+*.egg-info/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
+.env
+.env.*
