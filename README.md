@@ -1,4 +1,4 @@
-# LLM Project Monorepo
+# LLM Learning Monorepo
 
 My collection of hands-on Python projects, course exercises, and experiments with large language models. Topics include OpenAI and Anthropic APIs, prompt engineering, retrieval-augmented generation (RAG), evaluation, tool use, and AI agents.
 
