@@ -7,7 +7,6 @@ client = OpenAI(api_key="<OPENAI_API_TOKEN>")
 response = client.embeddings.create(
     model="text-embedding-3-small",
     input="embedding example test"
-
 )
 
 # Convert the response into a dictionary

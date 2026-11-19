@@ -1,0 +1,1 @@
+ For more advanced workflows, you can configure Codex to follow a PLANS.md or execution-plan template for longer-running or multi-step work.
