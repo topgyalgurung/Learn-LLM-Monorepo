@@ -1,5 +1,5 @@
 # Initialize the Pinecone client with your API key
-pc = Pinecone(api_key="pcsk_4v7yuN_Hr6dYuumVjYwu9GwU2B4BTFysUhPie3yw8hheSutLQYz4sjq8LabctaUGbpy8cB")
+pc = Pinecone(api_key="API_KEY")
 
 # Create Pinecone index
 pc.create_index(
