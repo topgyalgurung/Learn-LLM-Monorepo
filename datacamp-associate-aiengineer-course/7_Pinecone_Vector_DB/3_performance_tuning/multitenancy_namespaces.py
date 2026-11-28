@@ -2,6 +2,14 @@
 pc = Pinecone(api_key="API_KEY")
 index = pc.Index('datacamp-index')
 
+# Querying namespace
+
+"""
+namespaces can be used to separate vectors within a single index, 
+which enables targeted queries by minimizing the number of scanned records.
+"""
+# upsert to create namespaces implicitly if they dont exist
+
 # Upsert vector_set1 to namespace1
 index.upsert(
   vectors=vector_set1,
@@ -26,14 +34,10 @@ print(index.describe_index_stats())
  'total_vector_count': 1100}
 """
 
-# Querying namespace
-
-# Initialize the Pinecone client with your API key
-pc = Pinecone(api_key="pcsk_4v7yuN_Hr6dYuumVjYwu9GwU2B4BTFysUhPie3yw8hheSutLQYz4sjq8LabctaUGbpy8cB")
-
-index = pc.Index('datacamp-index')
 
 # Query namespace1 with the vector provided
+vector=[]
+
 query_result = index.query(
     vector=vector,
     namespace="namespace1",

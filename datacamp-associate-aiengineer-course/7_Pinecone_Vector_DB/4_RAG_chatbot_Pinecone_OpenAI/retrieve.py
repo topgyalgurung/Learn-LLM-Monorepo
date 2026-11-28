@@ -1,6 +1,3 @@
-# Initialize the Pinecone client
-pc = Pinecone(api_key="API_KEY")
-index = pc.Index('pinecone-datacamp')
 
 # Define a retrieve function that takes four arguments: query, top_k, namespace, and emb_model
 def retrieve(query, top_k, namespace, emb_model):
@@ -22,6 +19,7 @@ def retrieve(query, top_k, namespace, emb_model):
         sources.append((doc['metadata']['title'], doc['metadata']['url']))
     
     return retrieved_docs, sources
+
 
 documents, sources = retrieve(
   query="How to build next-level Q&A with OpenAI",

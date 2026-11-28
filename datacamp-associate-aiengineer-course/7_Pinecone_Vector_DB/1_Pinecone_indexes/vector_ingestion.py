@@ -3,6 +3,16 @@ from pinecone import Pinecone, ServerlessSpec
 
 pc = Pinecone(api_key=API_KEY)
 
+# Create your Pinecone index
+pc.create_index(
+    name="datacamp-index", 
+    dimension=1536, 
+    spec=ServerlessSpec(
+        cloud='aws', 
+        region='us-east-1'
+    )
+)
+
 # Checking dimensionality 
 
 vectors=[
@@ -20,17 +30,6 @@ vectors=[
 Before we start ingesting vectors, it's also important to check that they have the same dimensionality as the index.
 """
 
-
-# Create your Pinecone index
-pc.create_index(
-    name="datacamp-index", 
-    dimension=1536, 
-    spec=ServerlessSpec(
-        cloud='aws', 
-        region='us-east-1'
-    )
-)
-
 # Check that each vector has a dimensionality of 1536
 vector_dims = [len(vector['values']) == 1536 for vector in vectors]
 print(all(vector_dims))
@@ -39,6 +38,8 @@ print(all(vector_dims))
 
 # Connect to your index
 index = pc.Index("datacamp-index")
+
+""" Upserting Vectors """
 
 # Ingest the vectors and metadata
 index.upsert(

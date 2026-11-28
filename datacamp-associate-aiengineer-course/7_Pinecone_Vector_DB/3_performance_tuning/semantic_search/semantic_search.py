@@ -1,3 +1,5 @@
+
+"""Step 1: set up pinecone and open ai """
 # Initialize the Pinecone client with your API key
 pc = Pinecone(api_key="API_KEY")
 
@@ -10,6 +12,14 @@ pc.create_index(
 
 # Connect to index and print the index statistics
 index = pc.Index("pinecone-datacamp")
+
+# Step 2: ingest documents to pinecone index
+import pandas as pd 
+import numpy as np
+from uuid import uuid4
+
+df = pd.read_csv("squad_dataset.csv")
+
 print(index.describe_index_stats())
 """
 {'dimension': 1536,
@@ -18,7 +28,8 @@ print(index.describe_index_stats())
  'total_vector_count': 0}
 """
 
-# upsert vector 
+# Step 3: ingest documents to pinecone index 
+
 
 batch_limit = 100
 
@@ -39,8 +50,8 @@ for batch in np.array_split(df, len(df) / batch_limit):
     # Upsert vectors to the correct namespace
     index.upsert(vectors=zip(ids, embeds, metadatas), namespace="squad_dataset")
  
- # Querying Vectors 
- # Initialize the Pinecone client
+ # Step 4: Querying Vectors 
+
 
 query = "What is in front of the Notre Dame Main Building?"
 
@@ -58,6 +69,7 @@ retrieved_docs = index.query(
     namespace="squad_dataset",
     include_metadata=True
 )
+
 
 for result in retrieved_docs['matches']:
     print(f"{result['id']}: {round(result['score'], 2)}")

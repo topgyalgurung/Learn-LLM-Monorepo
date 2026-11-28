@@ -25,8 +25,10 @@ query_result = index.query(
 )
 
 print(query_result)
-# {'matches': [{'id': '0', 'score': 0.999993086, 'values': []},
+"""
+{'matches': [{'id': '0', 'score': 0.999993086, 'values': []},
              {'id': '89', 'score': 0.0636454448, 'values': []},
              {'id': '42', 'score': 0.0620650426, 'values': []}],
  'namespace': '',
  'usage': {'egressBytes': 36.0, 'read_units': 1}}
+ """

@@ -5,3 +5,4 @@ def prompt_with_context_builder(query, docs):
 
     prompt = prompt_start + delim.join(docs) + prompt_end
     return prompt
+
