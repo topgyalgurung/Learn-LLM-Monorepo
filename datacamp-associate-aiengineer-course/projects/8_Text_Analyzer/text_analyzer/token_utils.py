@@ -13,6 +13,5 @@ def tokenize(text, regex=r'[a-zA-z]+'):
   """
   return re.findall(regex, text, flags=re.IGNORECASE)
 
-
 # Print the docstring
 help(tokenize)

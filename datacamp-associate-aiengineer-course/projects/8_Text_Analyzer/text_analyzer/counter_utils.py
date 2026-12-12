@@ -1,4 +1,3 @@
-# Import needed functionality
 from collections import Counter
 
 def plot_counter(counter, n_most_common=5):

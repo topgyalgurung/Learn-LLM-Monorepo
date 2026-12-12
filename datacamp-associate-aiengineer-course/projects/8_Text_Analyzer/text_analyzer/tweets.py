@@ -1,8 +1,9 @@
-from .social_media import SocialMedia
 
 # consider filter_lines has already been loaded in your environment
-
 # Define a Tweet class that inherits from SocialMedia
+
+from .social_media import SocialMedia
+
 class Tweets(SocialMedia):
     def __init__(self, text):
         # Call parent's __init__ with super()

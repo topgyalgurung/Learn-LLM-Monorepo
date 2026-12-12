@@ -61,8 +61,6 @@ def use_inherited_method():
     my_tweets.retweets.plot_counts("hashtag_counts")
 
      
-
-
 def main():
 
     plot_count()
@@ -71,21 +69,4 @@ def main():
     dir_and_help()
     use_inherited_method()
 
-
-"""
-help(my_tweet.plot_counts)
-
-Help on method plot_counts in module text_analyzer.document:
-
-plot_counts(attribute='word_counts', n_most_common=5) method of text_analyzer.tweets.Tweets instance
-    Plot most common elements of a ``collections.Counter`` instance attribute
-
-    :param attribute: name of ``Counter`` attribute to use as object to plot
-    :param n_most_common: number of elements to plot (using ``Counter.most_common()``)
-    :return: None; a plot is shown using matplotlib
-
-    >>> doc = Document("duck duck goose is fun when you're the goose")
-    >>> doc.plot_counts('word_counts', n_most_common=5)  # same as default call
-
-"""
 
