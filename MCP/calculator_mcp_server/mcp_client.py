@@ -1,9 +1,15 @@
 
 from fastmcp import Client
 from CalculatorMCPServer import mcp
+from fastmcp.client.transports import StdioTransport
 
 client = Client(mcp)
 print(f"client: {client}")
+
+transport_stdio = StdioTransport(
+    command="python",
+    args=["stdio_server.py"]
+)
 
 # call tools 
 

@@ -16,6 +16,10 @@ register_tools(mcp)
 register_resources(mcp)
 register_prompts(mcp)
 
+# initializes MCP Server to listen on stdin/stdout
+if __name__=="__main__":
+    mcp.run()
+
     
 
 
