@@ -1,0 +1,31 @@
+
+from fastmcp import Client
+from CalculatorMCPServer import mcp
+
+client = Client(mcp)
+print(f"client: {client}")
+
+# call tools 
+
+async def call_add_tool(a: int, b: int):
+    async with client:
+        result = await client.call_tool("add", {"a": a, "b": b})
+        return result
+
+
+async def call_subtract_tool(a: int, b: int):
+    async with client:
+        result = await client.call_tool("subtract", {"a": a, "b": b})
+        return result
+
+
+async def list_tools():
+    async with client:
+        tools = await client.list_tools()
+        print("Available tools:\n")
+        for tool in tools:
+            print(f"Tool name -> {tool.name}: {tool.description}\n")
+            # print(tool.inputSchema)
+            # print(tool.outputSchema)
+        # print("first tool object: ",tools[0])
+        

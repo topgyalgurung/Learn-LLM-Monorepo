@@ -1,0 +1,38 @@
+
+import asyncio
+
+from utils import make_dir
+from utils import test_port
+from mcp_client import call_add_tool
+from mcp_client import call_subtract_tool
+from mcp_client import list_tools
+
+PORT = 8000
+
+async def main():
+    make_dir()
+    print(f"Port {PORT} is available: {not test_port()}")
+
+    response = await call_add_tool(4,5)
+     
+    # The actual answer/data
+    print("\nResult Data .data :")
+    print(response.data)  # 9
+
+    # Content (text format)
+    print("\nContent (as text):")
+    print(response.content[0].text)  # "9"
+
+    # Structured content (as dictionary)
+    print("\nStructured Content:")
+    print(response.structured_content) 
+
+    sub_response = await call_subtract_tool(4, 5)
+    print(sub_response.content[0].text) 
+
+    list_response = await list_tools()
+    print(list_response)
+
+
+if __name__=="__main__":
+     asyncio.run(main())
