@@ -6,6 +6,8 @@ from utils import test_port
 from mcp_client import call_add_tool
 from mcp_client import call_subtract_tool
 from mcp_client import list_tools
+from mcp_client import call_resource, call_resource2
+from mcp_client import call_prompt
 
 PORT = 8000
 
@@ -32,6 +34,30 @@ async def main():
 
     list_response = await list_tools()
     print(list_response)
+
+    response = await call_resource("README.txt")
+    print(response[0].text)
+
+    response = await call_resource2("random.txt")
+    resource = response[0]
+
+    print(f"uri:      {resource.uri}")
+    print(f"mimeType: {resource.mimeType}")
+    print(f"meta:     {resource.meta}")
+    print(f"text:     {resource.text}")
+
+    response = await call_prompt("CODE TO BE REVIEWED")
+    message=response.messages[0]
+    print(f"\nPrompt Role:{message.role}")
+    print(f"Prompt Content:{message.content.text}")
+
+
+
+
+
+
+
+
 
 
 if __name__=="__main__":

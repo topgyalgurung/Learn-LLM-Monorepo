@@ -1,5 +1,9 @@
 
-def register_resource(mcp): 
+def register_resources(mcp): 
+
+    @mcp.resource("file:///endpoint/{name}")
+    def document_message(name: str) -> str:
+        return f"Document contents of {name}"
 
     @mcp.resource("file://endpoint2/{name}")
     def read_document(name: str) -> str:

@@ -30,3 +30,23 @@ async def list_tools():
             # print(tool.outputSchema)
         # print("first tool object: ",tools[0])
         
+
+# call resource 
+
+async def call_resource(name):
+    async with client:
+        result = await client.read_resource(f"file:///endpoint/{name}")
+        return result
+
+async def call_resource2(name):
+    async with client:
+        result = await client.read_resource(f"file://endpoint2/{name}")
+        return result
+
+# call prompt
+
+async def call_prompt(code):
+    async with client:
+
+        result = await client.get_prompt("review_code", {"code": code})
+        return result

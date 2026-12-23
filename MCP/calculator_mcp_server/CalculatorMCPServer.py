@@ -1,5 +1,7 @@
 from fastmcp import FastMCP
 from tools import register_tools
+from resource import register_resources
+from prompt import register_prompts
 
 mcp = FastMCP(
     name="CalculatorMCPServer",
@@ -11,8 +13,8 @@ print('mcp object',mcp)
 
 
 register_tools(mcp)
-# register_resources(mcp)
-# register_prompt(mcp)
+register_resources(mcp)
+register_prompts(mcp)
 
 if __name__=="__main__":
     mcp.run()
