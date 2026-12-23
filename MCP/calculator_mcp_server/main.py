@@ -9,11 +9,18 @@ from mcp_client import list_tools
 from mcp_client import call_resource, call_resource2
 from mcp_client import call_prompt
 
+from CalculatorMCPServer import mcp
+
 PORT = 8000
 
 async def main():
     make_dir()
     print(f"Port {PORT} is available: {not test_port()}")
+
+    # runs the server concurrently without blocking 
+    server_task = asyncio.create_task(mcp.run_http_async(port=PORT))
+    print(f"HTTP MCP Server started in background on port {PORT}")
+    # await mcp.run_http_async(port=PORT)
 
     response = await call_add_tool(4,5)
      
@@ -51,14 +58,8 @@ async def main():
     print(f"\nPrompt Role:{message.role}")
     print(f"Prompt Content:{message.content.text}")
 
-
-
-
-
-
-
-
-
+    # Keep the program running until the server stops
+    await server_task
 
 if __name__=="__main__":
      asyncio.run(main())
