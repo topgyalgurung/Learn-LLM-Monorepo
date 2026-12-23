@@ -39,4 +39,5 @@ async def main():
             print(response.content[0].text[:1000])
             print(docs.content[0].text[:500]) 
 
-asyncio.run(main())
+if __name__=="__main__":
+    asyncio.run(main())

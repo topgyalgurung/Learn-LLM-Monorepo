@@ -18,6 +18,7 @@ async def call_subtract_tool(a: int, b: int):
         result = await client.call_tool("subtract", {"a": a, "b": b})
         return result
 
+# list tools 
 
 async def list_tools():
     async with client:
