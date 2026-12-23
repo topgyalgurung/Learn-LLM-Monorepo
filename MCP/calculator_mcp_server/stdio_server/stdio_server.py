@@ -1,4 +1,3 @@
-server_content = '''
 from fastmcp import FastMCP
 
 mcp = FastMCP(
@@ -30,13 +29,3 @@ def review_code(code: str) -> str:
 
 if __name__ == "__main__":
     mcp.run()
-'''
-
-with open('stdio_server.py', 'w') as f:
-    f.write(server_content)
-    print("write success")
-
-print("Created corrected stdio_server.py file")
-
-
-
