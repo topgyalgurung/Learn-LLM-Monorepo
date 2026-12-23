@@ -24,5 +24,16 @@ User's timezone conversion request: {user_input}
 
 """
 
+
+# resource 
+@mcp.resource("file://location.txt")
+def get_locations():
+    try:
+        with open("location.txt", 'r') as f:
+            content = f.read()
+        return content
+    except FileNotFoundError:
+        return "location.txt file not found"
+
 if __name__=="__main__":
     mcp.run(transport="stdio")

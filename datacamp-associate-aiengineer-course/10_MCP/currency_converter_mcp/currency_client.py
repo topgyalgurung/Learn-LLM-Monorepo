@@ -129,6 +129,7 @@ print("=== Ambiguous request (prompt asks for clarification) ===")
 asyncio.run(call_llm_with_context("Convert some euros to dollars"))
 print("\n=== Unambiguous request (model calls tool) ===")
 asyncio.run(call_llm_with_context("How much is 50 GBP in euros?"))
+
 print(asyncio.run(get_context_from_mcp("How much is 50 GBP in euros?")))
 
 asyncio.run(read_prompt(user_input="How much is 50 GBP in euros?"))

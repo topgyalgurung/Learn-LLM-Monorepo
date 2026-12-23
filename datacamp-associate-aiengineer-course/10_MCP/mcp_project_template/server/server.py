@@ -1,0 +1,1 @@
+# MCP Server (exposes capabilities, no llm logic )
